@@ -8,6 +8,7 @@
 
 **Using the app**
 - [Building glow wallpapers](building-wallpapers)
+- [Wallpaper packs](wallpaper-packs)
 - [Tray reference](tray-settings)
 - [OpenRGB SDK server](openrgb-sdk-server)
 
