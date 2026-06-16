@@ -16,6 +16,7 @@
 - [Architecture](architecture)
 - [REST API](api)
 - [Plugin API](plugin-api)
+- [Widget skins](widget-skins)
 - [Publishing to Workshop](workshop-publishing)
 - [Building from source](building-from-source)
 
